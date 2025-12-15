@@ -1400,7 +1400,7 @@ AUTH_CONFIGS.forEach((testConfig) => {
       it('should be rejected given an invalid provider uid', () => {
         expect(() => auth.getUserByProviderUid('id', ''))
           .to.throw(FirebaseAuthError)
-          .with.property('code', 'auth/invalid-provider-id');
+          .with.property('code', 'auth/invalid-provider-uid');
       });
 
       it('should be rejected given an app which returns null access tokens', () => {
